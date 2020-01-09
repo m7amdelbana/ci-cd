@@ -1,0 +1,6 @@
+framework module Pods_ci_cd_ci_cdUITests {
+  umbrella header "Pods-ci-cd-ci-cdUITests-umbrella.h"
+
+  export *
+  module * { export * }
+}
