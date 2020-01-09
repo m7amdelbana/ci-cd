@@ -1,0 +1,610 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 50;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		DAB00BFA23C72E46007FD783 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = DAB00BF923C72E46007FD783 /* AppDelegate.swift */; };
+		DAB00BFC23C72E46007FD783 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = DAB00BFB23C72E46007FD783 /* SceneDelegate.swift */; };
+		DAB00BFF23C72E46007FD783 /* ci_cd.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = DAB00BFD23C72E46007FD783 /* ci_cd.xcdatamodeld */; };
+		DAB00C0123C72E46007FD783 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DAB00C0023C72E46007FD783 /* ContentView.swift */; };
+		DAB00C0323C72E49007FD783 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = DAB00C0223C72E49007FD783 /* Assets.xcassets */; };
+		DAB00C0623C72E49007FD783 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = DAB00C0523C72E49007FD783 /* Preview Assets.xcassets */; };
+		DAB00C0923C72E49007FD783 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = DAB00C0723C72E49007FD783 /* LaunchScreen.storyboard */; };
+		DAB00C1423C72E49007FD783 /* ci_cdTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = DAB00C1323C72E49007FD783 /* ci_cdTests.swift */; };
+		DAB00C1F23C72E49007FD783 /* ci_cdUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = DAB00C1E23C72E49007FD783 /* ci_cdUITests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		DAB00C1023C72E49007FD783 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = DAB00BEE23C72E46007FD783 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = DAB00BF523C72E46007FD783;
+			remoteInfo = "ci-cd";
+		};
+		DAB00C1B23C72E49007FD783 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = DAB00BEE23C72E46007FD783 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = DAB00BF523C72E46007FD783;
+			remoteInfo = "ci-cd";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		DAB00BF623C72E46007FD783 /* ci-cd.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "ci-cd.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		DAB00BF923C72E46007FD783 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		DAB00BFB23C72E46007FD783 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		DAB00BFE23C72E46007FD783 /* ci_cd.xcdatamodel */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = ci_cd.xcdatamodel; sourceTree = "<group>"; };
+		DAB00C0023C72E46007FD783 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		DAB00C0223C72E49007FD783 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		DAB00C0523C72E49007FD783 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		DAB00C0823C72E49007FD783 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		DAB00C0A23C72E49007FD783 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		DAB00C0F23C72E49007FD783 /* ci-cdTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "ci-cdTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		DAB00C1323C72E49007FD783 /* ci_cdTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ci_cdTests.swift; sourceTree = "<group>"; };
+		DAB00C1523C72E49007FD783 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		DAB00C1A23C72E49007FD783 /* ci-cdUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "ci-cdUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		DAB00C1E23C72E49007FD783 /* ci_cdUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ci_cdUITests.swift; sourceTree = "<group>"; };
+		DAB00C2023C72E49007FD783 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		DAB00BF323C72E46007FD783 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DAB00C0C23C72E49007FD783 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DAB00C1723C72E49007FD783 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		DAB00BED23C72E46007FD783 = {
+			isa = PBXGroup;
+			children = (
+				DAB00BF823C72E46007FD783 /* ci-cd */,
+				DAB00C1223C72E49007FD783 /* ci-cdTests */,
+				DAB00C1D23C72E49007FD783 /* ci-cdUITests */,
+				DAB00BF723C72E46007FD783 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		DAB00BF723C72E46007FD783 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				DAB00BF623C72E46007FD783 /* ci-cd.app */,
+				DAB00C0F23C72E49007FD783 /* ci-cdTests.xctest */,
+				DAB00C1A23C72E49007FD783 /* ci-cdUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		DAB00BF823C72E46007FD783 /* ci-cd */ = {
+			isa = PBXGroup;
+			children = (
+				DAB00BF923C72E46007FD783 /* AppDelegate.swift */,
+				DAB00BFB23C72E46007FD783 /* SceneDelegate.swift */,
+				DAB00C0023C72E46007FD783 /* ContentView.swift */,
+				DAB00C0223C72E49007FD783 /* Assets.xcassets */,
+				DAB00C0723C72E49007FD783 /* LaunchScreen.storyboard */,
+				DAB00C0A23C72E49007FD783 /* Info.plist */,
+				DAB00BFD23C72E46007FD783 /* ci_cd.xcdatamodeld */,
+				DAB00C0423C72E49007FD783 /* Preview Content */,
+			);
+			path = "ci-cd";
+			sourceTree = "<group>";
+		};
+		DAB00C0423C72E49007FD783 /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				DAB00C0523C72E49007FD783 /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		DAB00C1223C72E49007FD783 /* ci-cdTests */ = {
+			isa = PBXGroup;
+			children = (
+				DAB00C1323C72E49007FD783 /* ci_cdTests.swift */,
+				DAB00C1523C72E49007FD783 /* Info.plist */,
+			);
+			path = "ci-cdTests";
+			sourceTree = "<group>";
+		};
+		DAB00C1D23C72E49007FD783 /* ci-cdUITests */ = {
+			isa = PBXGroup;
+			children = (
+				DAB00C1E23C72E49007FD783 /* ci_cdUITests.swift */,
+				DAB00C2023C72E49007FD783 /* Info.plist */,
+			);
+			path = "ci-cdUITests";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		DAB00BF523C72E46007FD783 /* ci-cd */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DAB00C2323C72E4A007FD783 /* Build configuration list for PBXNativeTarget "ci-cd" */;
+			buildPhases = (
+				DAB00BF223C72E46007FD783 /* Sources */,
+				DAB00BF323C72E46007FD783 /* Frameworks */,
+				DAB00BF423C72E46007FD783 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "ci-cd";
+			productName = "ci-cd";
+			productReference = DAB00BF623C72E46007FD783 /* ci-cd.app */;
+			productType = "com.apple.product-type.application";
+		};
+		DAB00C0E23C72E49007FD783 /* ci-cdTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DAB00C2623C72E4A007FD783 /* Build configuration list for PBXNativeTarget "ci-cdTests" */;
+			buildPhases = (
+				DAB00C0B23C72E49007FD783 /* Sources */,
+				DAB00C0C23C72E49007FD783 /* Frameworks */,
+				DAB00C0D23C72E49007FD783 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				DAB00C1123C72E49007FD783 /* PBXTargetDependency */,
+			);
+			name = "ci-cdTests";
+			productName = "ci-cdTests";
+			productReference = DAB00C0F23C72E49007FD783 /* ci-cdTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		DAB00C1923C72E49007FD783 /* ci-cdUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DAB00C2923C72E4A007FD783 /* Build configuration list for PBXNativeTarget "ci-cdUITests" */;
+			buildPhases = (
+				DAB00C1623C72E49007FD783 /* Sources */,
+				DAB00C1723C72E49007FD783 /* Frameworks */,
+				DAB00C1823C72E49007FD783 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				DAB00C1C23C72E49007FD783 /* PBXTargetDependency */,
+			);
+			name = "ci-cdUITests";
+			productName = "ci-cdUITests";
+			productReference = DAB00C1A23C72E49007FD783 /* ci-cdUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		DAB00BEE23C72E46007FD783 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1130;
+				LastUpgradeCheck = 1130;
+				ORGANIZATIONNAME = "Mohamed Elbana";
+				TargetAttributes = {
+					DAB00BF523C72E46007FD783 = {
+						CreatedOnToolsVersion = 11.3;
+					};
+					DAB00C0E23C72E49007FD783 = {
+						CreatedOnToolsVersion = 11.3;
+						TestTargetID = DAB00BF523C72E46007FD783;
+					};
+					DAB00C1923C72E49007FD783 = {
+						CreatedOnToolsVersion = 11.3;
+						TestTargetID = DAB00BF523C72E46007FD783;
+					};
+				};
+			};
+			buildConfigurationList = DAB00BF123C72E46007FD783 /* Build configuration list for PBXProject "ci-cd" */;
+			compatibilityVersion = "Xcode 9.3";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = DAB00BED23C72E46007FD783;
+			productRefGroup = DAB00BF723C72E46007FD783 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				DAB00BF523C72E46007FD783 /* ci-cd */,
+				DAB00C0E23C72E49007FD783 /* ci-cdTests */,
+				DAB00C1923C72E49007FD783 /* ci-cdUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		DAB00BF423C72E46007FD783 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DAB00C0923C72E49007FD783 /* LaunchScreen.storyboard in Resources */,
+				DAB00C0623C72E49007FD783 /* Preview Assets.xcassets in Resources */,
+				DAB00C0323C72E49007FD783 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DAB00C0D23C72E49007FD783 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DAB00C1823C72E49007FD783 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		DAB00BF223C72E46007FD783 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DAB00BFA23C72E46007FD783 /* AppDelegate.swift in Sources */,
+				DAB00BFF23C72E46007FD783 /* ci_cd.xcdatamodeld in Sources */,
+				DAB00C0123C72E46007FD783 /* ContentView.swift in Sources */,
+				DAB00BFC23C72E46007FD783 /* SceneDelegate.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DAB00C0B23C72E49007FD783 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DAB00C1423C72E49007FD783 /* ci_cdTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DAB00C1623C72E49007FD783 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DAB00C1F23C72E49007FD783 /* ci_cdUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		DAB00C1123C72E49007FD783 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = DAB00BF523C72E46007FD783 /* ci-cd */;
+			targetProxy = DAB00C1023C72E49007FD783 /* PBXContainerItemProxy */;
+		};
+		DAB00C1C23C72E49007FD783 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = DAB00BF523C72E46007FD783 /* ci-cd */;
+			targetProxy = DAB00C1B23C72E49007FD783 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		DAB00C0723C72E49007FD783 /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				DAB00C0823C72E49007FD783 /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		DAB00C2123C72E4A007FD783 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.2;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		DAB00C2223C72E4A007FD783 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.2;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		DAB00C2423C72E4A007FD783 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_ASSET_PATHS = "\"ci-cd/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				INFOPLIST_FILE = "ci-cd/Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "Mohamed-Elbana.ci-cd";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		DAB00C2523C72E4A007FD783 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_ASSET_PATHS = "\"ci-cd/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				INFOPLIST_FILE = "ci-cd/Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "Mohamed-Elbana.ci-cd";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		DAB00C2723C72E4A007FD783 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				INFOPLIST_FILE = "ci-cdTests/Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 13.2;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "Mohamed-Elbana.ci-cdTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ci-cd.app/ci-cd";
+			};
+			name = Debug;
+		};
+		DAB00C2823C72E4A007FD783 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				INFOPLIST_FILE = "ci-cdTests/Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 13.2;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "Mohamed-Elbana.ci-cdTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ci-cd.app/ci-cd";
+			};
+			name = Release;
+		};
+		DAB00C2A23C72E4A007FD783 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				INFOPLIST_FILE = "ci-cdUITests/Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "Mohamed-Elbana.ci-cdUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "ci-cd";
+			};
+			name = Debug;
+		};
+		DAB00C2B23C72E4A007FD783 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				INFOPLIST_FILE = "ci-cdUITests/Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "Mohamed-Elbana.ci-cdUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "ci-cd";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		DAB00BF123C72E46007FD783 /* Build configuration list for PBXProject "ci-cd" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DAB00C2123C72E4A007FD783 /* Debug */,
+				DAB00C2223C72E4A007FD783 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		DAB00C2323C72E4A007FD783 /* Build configuration list for PBXNativeTarget "ci-cd" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DAB00C2423C72E4A007FD783 /* Debug */,
+				DAB00C2523C72E4A007FD783 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		DAB00C2623C72E4A007FD783 /* Build configuration list for PBXNativeTarget "ci-cdTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DAB00C2723C72E4A007FD783 /* Debug */,
+				DAB00C2823C72E4A007FD783 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		DAB00C2923C72E4A007FD783 /* Build configuration list for PBXNativeTarget "ci-cdUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DAB00C2A23C72E4A007FD783 /* Debug */,
+				DAB00C2B23C72E4A007FD783 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCVersionGroup section */
+		DAB00BFD23C72E46007FD783 /* ci_cd.xcdatamodeld */ = {
+			isa = XCVersionGroup;
+			children = (
+				DAB00BFE23C72E46007FD783 /* ci_cd.xcdatamodel */,
+			);
+			currentVersion = DAB00BFE23C72E46007FD783 /* ci_cd.xcdatamodel */;
+			path = ci_cd.xcdatamodeld;
+			sourceTree = "<group>";
+			versionGroupType = wrapper.xcdatamodel;
+		};
+/* End XCVersionGroup section */
+	};
+	rootObject = DAB00BEE23C72E46007FD783 /* Project object */;
+}
